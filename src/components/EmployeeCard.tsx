@@ -19,6 +19,7 @@ function EmployeeCard({ employee }: EmployeeCardProps) {
         <strong>
           {employee.name.first} {employee.name.last}
         </strong>
+        <br />
         {employee.email}
       </figcaption>
     </figure>
